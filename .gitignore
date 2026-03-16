@@ -1,0 +1,14 @@
+# Pastas de ambiente virtual (caso crie depois)
+venv/
+env/
+.env
+
+# Arquivos temporários do Python e Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Opcional: Ignorar a pasta de dados se os arquivos forem muito pesados (> 50MB)
+# Se quiser subir os dados porque são leves, basta apagar as duas linhas abaixo:
+data/raw/
+data/processed/
